@@ -1,14 +1,14 @@
 class Githugs < Formula
   desc "Zsh prompt with a heart and help for when git yells at you"
   homepage "https://githugs.dev/terminal/"
-  url "https://github.com/githugsdev/githugs/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "3aef72315aa7659c775d57430a6d5857cc746a2c326dac78b8dc414d63fcb576"
+  url "https://github.com/githugsdev/githugs/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "33ad4fc94c3b595464111bbd504a7c4112c74ee006cf07411ce5d7620434a1f7"
   license "MIT"
 
   uses_from_macos "zsh" => :test
 
   def install
-    bin.install "git-hug"
+    bin.install "git-hug", "git-bye"
     pkgshare.install "githugs.zsh"
   end
 
@@ -21,6 +21,7 @@ class Githugs < Formula
 
   test do
     assert_match "how to fix it", shell_output("#{bin}/git-hug -h")
+    assert_match "forgot to commit", shell_output("#{bin}/git-bye -h")
     assert_match "♡", shell_output("zsh -fc 'source #{pkgshare}/githugs.zsh; print -r -- $GITHUGS_HEART'")
   end
 end
