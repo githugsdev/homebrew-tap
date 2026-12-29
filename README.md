@@ -1,27 +1,28 @@
 # GitHugs tap
 
-My terminal tools for [Homebrew](https://brew.sh).
+My terminal tools for [Homebrew](https://brew.sh). It's a prompt with a heart and `git hug` for when git yells at you.
 
-| Tool | What it does | Get it |
-| --- | --- | --- |
-| [git hug](https://github.com/githugsdev/git-hug) | Tells you what went wrong when git yells at you | `brew install githugsdev/tap/git-hug` |
-| [Boop](https://githugs.dev/boop) | A little zsh prompt with a heart | `brew install githugsdev/tap/boop` |
+```
+brew install githugsdev/tap/githugs
+```
+
+See it at [githugs.dev/terminal](https://githugs.dev/terminal).
 
 ## Shipping a new version
 
 This part is for me.
 
-1. Tag it in the tool's own repo:
+1. Tag it in the githugs repo:
 
    ```
-   git tag v1.0.1
-   git push origin v1.0.1
+   git tag v1.1.1
+   git push origin v1.1.1
    ```
 
 2. Come back here and run this with the same number:
 
    ```
-   sh update.sh git-hug 1.0.1
+   sh update.sh githugs 1.1.1
    ```
 
 3. Commit and push.

@@ -5,12 +5,12 @@
 #
 # Homebrew checks a fingerprint of every download. This gets the new one after you push a tag
 #
-#   sh update.sh git-hug 1.0.1
+#   sh update.sh githugs 1.1.1
 
 set -eu
 
-name=${1:?Which one? Like git-hug}
-version=${2:?Which version? Like 1.0.1}
+name=${1:?Which one? Like githugs}
+version=${2:?Which version? Like 1.1.1}
 
 formula=$(dirname "$0")/Formula/$name.rb
 url=https://github.com/githugsdev/$name/archive/refs/tags/v$version.tar.gz
