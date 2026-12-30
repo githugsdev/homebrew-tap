@@ -1,8 +1,8 @@
 class Githugs < Formula
   desc "Zsh prompt with a heart and help for when git yells at you"
   homepage "https://githugs.dev/terminal/"
-  url "https://github.com/githugsdev/githugs/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "fadb264012b68709fa9fb8af33da2ad87e48190acce6cbab91d92632e7dba89b"
+  url "https://github.com/githugsdev/githugs/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "f9a638aecc5191a67474aaaebd3323efd4764858aae1754f08af74dd934899ff"
   license "MIT"
 
   uses_from_macos "zsh" => :test
